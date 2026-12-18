@@ -327,7 +327,7 @@ if [ -f $CERTIFICATE_PATH/$second_param.csr ]; then
           exit 0
       fi
   fi
-  sed --in-place '/$second_param/d' $HOSTS_FILE
+  sed --in-place "/$second_param/d" $HOSTS_FILE
   rm $CERTIFICATE_PATH/$second_param.*
   echo -e "${CLR_GREEN}DONE!${CLR_DEFAULT} The Client CA for domain ${CLR_CYAN}$second_param${CLR_DEFAULT} has successfully removed from this machine."
   echo -e "Check it out via command: ${CLR_CYAN}localssl list${CLR_DEFAULT}"

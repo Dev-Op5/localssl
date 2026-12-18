@@ -267,7 +267,7 @@ if [ -f $CERTIFICATE_PATH/$second_param.csr ]; then
           exit 0
       fi
   fi
-  sed --in-place '/$second_param/d' $HOSTS_FILE
+  sed --in-place "/$second_param/d" $HOSTS_FILE
   rm $CERTIFICATE_PATH/$second_param.*
 fi
 
